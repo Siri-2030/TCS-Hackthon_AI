@@ -5,13 +5,13 @@ SIGNALS = ["vib", "pm", "cover", "delay", "defect", "att", "change", "notes"]
 # An alarm fires if ANY signal crosses its limit.  (op, limit)
 # ASSUMPTION: limits are plant-style thresholds; confirm with the lead.
 LIMITS = {
-    "vib":    (">", 7.0),
-    "pm":     (">", 21),
-    "cover":  ("<", 20),
-    "delay":  (">", 3),
-    "defect": (">", 4.0),
-    "att":    ("<", 88),
-    "change": (">", 10),
+    "vib":    (">", 7.1),
+    "pm":     (">", 22),
+    "cover":  ("<", 13.5),
+    "delay":  (">", 18),
+    "defect": (">", 6.1),
+    "att":    ("<", 74),
+    "change": (">", 30),
     "notes":  (">", 4),
 }
 WATCH = 0.3       # alert cut-off: p >= WATCH raises an alert

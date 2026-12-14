@@ -4,8 +4,8 @@
     "recall": 0.862
   },
   "limit_alarm": {
-    "precision": 0.358,
-    "recall": 1.0
+    "precision": 0.465,
+    "recall": 0.919
   },
   "model_critical": {
     "precision": 0.882,
@@ -18,6 +18,6 @@
   "stub": false,
   "model_precision": 0.747,
   "model_recall": 0.862,
-  "limit_precision": 0.358,
-  "limit_recall": 1.0
+  "limit_precision": 0.465,
+  "limit_recall": 0.919
 }
