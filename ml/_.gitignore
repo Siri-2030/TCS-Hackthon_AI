@@ -1,0 +1,5 @@
+# keep the committed model artefacts even if a root rule ignores *.joblib / *.json
+!model.joblib
+!metrics.json
+__pycache__/
+.pytest_cache/

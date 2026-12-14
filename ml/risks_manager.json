@@ -1,0 +1,522 @@
+[
+  {
+    "id": "L2",
+    "name": "CNC machining",
+    "asset": "Spindle CNC-07",
+    "units": 620,
+    "margin": 900,
+    "penalty": 450000,
+    "order": "Brake housings, ships 15 Dec",
+    "values": {
+      "vib": 7.4,
+      "pm": 18,
+      "cover": 26,
+      "delay": 2,
+      "defect": 3.1,
+      "att": 91,
+      "change": 8,
+      "notes": 3
+    },
+    "note_log": [
+      "06:40 Spindle noise on CNC-07."
+    ],
+    "p": 0.8849,
+    "rupees_at_risk": 891979,
+    "drivers": [
+      {
+        "key": "vib",
+        "value": 7.4,
+        "contribution": 1.684
+      },
+      {
+        "key": "notes",
+        "value": 3.0,
+        "contribution": 0.649
+      },
+      {
+        "key": "pm",
+        "value": 18.0,
+        "contribution": 0.607
+      },
+      {
+        "key": "defect",
+        "value": 3.1,
+        "contribution": 0.415
+      },
+      {
+        "key": "delay",
+        "value": 2.0,
+        "contribution": 0.232
+      },
+      {
+        "key": "change",
+        "value": 8.0,
+        "contribution": 0.198
+      },
+      {
+        "key": "cover",
+        "value": 26.0,
+        "contribution": 0.182
+      },
+      {
+        "key": "att",
+        "value": 91.0,
+        "contribution": 0.166
+      }
+    ],
+    "explanation": "CNC machining (Spindle CNC-07) has a 88% chance of disruption, about Rs 891,979 at risk. Biggest driver: vib.",
+    "actions": [
+      {
+        "id": "machine_inspect",
+        "label": "Inspect the machine",
+        "owner": "Maintenance",
+        "cost": 18000
+      },
+      {
+        "id": "material_expedite",
+        "label": "Expedite material",
+        "owner": "Stores",
+        "cost": 22000
+      },
+      {
+        "id": "material_resequence",
+        "label": "Re-sequence material",
+        "owner": "Supervisor",
+        "cost": 8000
+      }
+    ]
+  },
+  {
+    "id": "L3",
+    "name": "Welding",
+    "asset": "Robot WR-11",
+    "units": 400,
+    "margin": 700,
+    "penalty": 200000,
+    "order": "Chassis frames, ships 17 Dec",
+    "values": {
+      "vib": 4.2,
+      "pm": 9,
+      "cover": 14,
+      "delay": 6,
+      "defect": 2.6,
+      "att": 88,
+      "change": 12,
+      "notes": 2
+    },
+    "note_log": [
+      "07:10 Wire stock low at WR-11."
+    ],
+    "p": 0.879,
+    "rupees_at_risk": 421920,
+    "drivers": [
+      {
+        "key": "delay",
+        "value": 6.0,
+        "contribution": 2.091
+      },
+      {
+        "key": "cover",
+        "value": 14.0,
+        "contribution": 0.742
+      },
+      {
+        "key": "change",
+        "value": 12.0,
+        "contribution": 0.618
+      },
+      {
+        "key": "att",
+        "value": 88.0,
+        "contribution": 0.399
+      },
+      {
+        "key": "pm",
+        "value": 9.0,
+        "contribution": -0.323
+      },
+      {
+        "key": "defect",
+        "value": 2.6,
+        "contribution": 0.216
+      },
+      {
+        "key": "notes",
+        "value": 2.0,
+        "contribution": 0.215
+      },
+      {
+        "key": "vib",
+        "value": 4.2,
+        "contribution": 0.117
+      }
+    ],
+    "explanation": "Welding (Robot WR-11) has a 88% chance of disruption, about Rs 421,920 at risk. Biggest driver: delay.",
+    "actions": [
+      {
+        "id": "material_expedite",
+        "label": "Expedite material",
+        "owner": "Stores",
+        "cost": 22000
+      },
+      {
+        "id": "machine_inspect",
+        "label": "Inspect the machine",
+        "owner": "Maintenance",
+        "cost": 18000
+      },
+      {
+        "id": "material_resequence",
+        "label": "Re-sequence material",
+        "owner": "Supervisor",
+        "cost": 8000
+      }
+    ]
+  },
+  {
+    "id": "L5",
+    "name": "Assembly",
+    "asset": "Cell AS-04",
+    "units": 700,
+    "margin": 550,
+    "penalty": 250000,
+    "order": "Gearboxes, ships 16 Dec",
+    "values": {
+      "vib": 3.4,
+      "pm": 6,
+      "cover": 34,
+      "delay": 1,
+      "defect": 2.0,
+      "att": 72,
+      "change": 9,
+      "notes": 1
+    },
+    "note_log": [
+      "06:30 Two skilled operators on leave."
+    ],
+    "p": 0.1518,
+    "rupees_at_risk": 96393,
+    "drivers": [
+      {
+        "key": "att",
+        "value": 72.0,
+        "contribution": 1.641
+      },
+      {
+        "key": "pm",
+        "value": 6.0,
+        "contribution": -0.633
+      },
+      {
+        "key": "change",
+        "value": 9.0,
+        "contribution": 0.303
+      },
+      {
+        "key": "vib",
+        "value": 3.4,
+        "contribution": -0.274
+      },
+      {
+        "key": "delay",
+        "value": 1.0,
+        "contribution": -0.232
+      },
+      {
+        "key": "notes",
+        "value": 1.0,
+        "contribution": -0.219
+      },
+      {
+        "key": "cover",
+        "value": 34.0,
+        "contribution": -0.191
+      },
+      {
+        "key": "defect",
+        "value": 2.0,
+        "contribution": -0.022
+      }
+    ],
+    "explanation": "Assembly (Cell AS-04) has a 15% chance of disruption, about Rs 96,393 at risk. Biggest driver: att.",
+    "actions": [
+      {
+        "id": "machine_inspect",
+        "label": "Inspect the machine",
+        "owner": "Maintenance",
+        "cost": 18000
+      },
+      {
+        "id": "machine_slow",
+        "label": "Slow the machine",
+        "owner": "Supervisor",
+        "cost": 9000
+      },
+      {
+        "id": "material_expedite",
+        "label": "Expedite material",
+        "owner": "Stores",
+        "cost": 22000
+      }
+    ]
+  },
+  {
+    "id": "L4",
+    "name": "Painting",
+    "asset": "Booth PB-01",
+    "units": 500,
+    "margin": 400,
+    "penalty": 90000,
+    "order": "Fenders, ships 18 Dec",
+    "values": {
+      "vib": 2.6,
+      "pm": 2,
+      "cover": 30,
+      "delay": 1,
+      "defect": 5.8,
+      "att": 94,
+      "change": 5,
+      "notes": 4
+    },
+    "note_log": [
+      "06:05 Orange peel on last batch."
+    ],
+    "p": 0.1603,
+    "rupees_at_risk": 46487,
+    "drivers": [
+      {
+        "key": "defect",
+        "value": 5.8,
+        "contribution": 1.488
+      },
+      {
+        "key": "notes",
+        "value": 4.0,
+        "contribution": 1.082
+      },
+      {
+        "key": "pm",
+        "value": 2.0,
+        "contribution": -1.047
+      },
+      {
+        "key": "vib",
+        "value": 2.6,
+        "contribution": -0.666
+      },
+      {
+        "key": "delay",
+        "value": 1.0,
+        "contribution": -0.232
+      },
+      {
+        "key": "change",
+        "value": 5.0,
+        "contribution": -0.117
+      },
+      {
+        "key": "att",
+        "value": 94.0,
+        "contribution": -0.067
+      },
+      {
+        "key": "cover",
+        "value": 30.0,
+        "contribution": -0.004
+      }
+    ],
+    "explanation": "Painting (Booth PB-01) has a 16% chance of disruption, about Rs 46,487 at risk. Biggest driver: defect.",
+    "actions": [
+      {
+        "id": "material_expedite",
+        "label": "Expedite material",
+        "owner": "Stores",
+        "cost": 22000
+      },
+      {
+        "id": "quality_verify",
+        "label": "Verify quality",
+        "owner": "Quality",
+        "cost": 12000
+      },
+      {
+        "id": "material_resequence",
+        "label": "Re-sequence material",
+        "owner": "Supervisor",
+        "cost": 8000
+      }
+    ]
+  },
+  {
+    "id": "L1",
+    "name": "Stamping",
+    "asset": "Press ST-02",
+    "units": 900,
+    "margin": 300,
+    "penalty": 120000,
+    "order": "Door panels, ships 16 Dec",
+    "values": {
+      "vib": 3.1,
+      "pm": 4,
+      "cover": 40,
+      "delay": 0,
+      "defect": 1.4,
+      "att": 96,
+      "change": 3,
+      "notes": 0
+    },
+    "note_log": [
+      "05:55 Press ST-02 running normally."
+    ],
+    "p": 0.0025,
+    "rupees_at_risk": 975,
+    "drivers": [
+      {
+        "key": "pm",
+        "value": 4.0,
+        "contribution": -0.84
+      },
+      {
+        "key": "delay",
+        "value": 0.0,
+        "contribution": -0.697
+      },
+      {
+        "key": "notes",
+        "value": 0.0,
+        "contribution": -0.653
+      },
+      {
+        "key": "cover",
+        "value": 40.0,
+        "contribution": -0.471
+      },
+      {
+        "key": "vib",
+        "value": 3.1,
+        "contribution": -0.421
+      },
+      {
+        "key": "change",
+        "value": 3.0,
+        "contribution": -0.327
+      },
+      {
+        "key": "defect",
+        "value": 1.4,
+        "contribution": -0.261
+      },
+      {
+        "key": "att",
+        "value": 96.0,
+        "contribution": -0.222
+      }
+    ],
+    "explanation": "Stamping (Press ST-02) has a 0% chance of disruption, about Rs 975 at risk. Biggest driver: pm.",
+    "actions": [
+      {
+        "id": "machine_inspect",
+        "label": "Inspect the machine",
+        "owner": "Maintenance",
+        "cost": 18000
+      },
+      {
+        "id": "machine_slow",
+        "label": "Slow the machine",
+        "owner": "Supervisor",
+        "cost": 9000
+      },
+      {
+        "id": "material_expedite",
+        "label": "Expedite material",
+        "owner": "Stores",
+        "cost": 22000
+      }
+    ]
+  },
+  {
+    "id": "L6",
+    "name": "Packing",
+    "asset": "Line PK-03",
+    "units": 1200,
+    "margin": 120,
+    "penalty": 40000,
+    "order": "Spares, ships 19 Dec",
+    "values": {
+      "vib": 2.2,
+      "pm": 1,
+      "cover": 44,
+      "delay": 0,
+      "defect": 1.0,
+      "att": 97,
+      "change": 2,
+      "notes": 0
+    },
+    "note_log": [],
+    "p": 0.0007,
+    "rupees_at_risk": 129,
+    "drivers": [
+      {
+        "key": "pm",
+        "value": 1.0,
+        "contribution": -1.15
+      },
+      {
+        "key": "vib",
+        "value": 2.2,
+        "contribution": -0.862
+      },
+      {
+        "key": "delay",
+        "value": 0.0,
+        "contribution": -0.697
+      },
+      {
+        "key": "cover",
+        "value": 44.0,
+        "contribution": -0.658
+      },
+      {
+        "key": "notes",
+        "value": 0.0,
+        "contribution": -0.653
+      },
+      {
+        "key": "change",
+        "value": 2.0,
+        "contribution": -0.432
+      },
+      {
+        "key": "defect",
+        "value": 1.0,
+        "contribution": -0.42
+      },
+      {
+        "key": "att",
+        "value": 97.0,
+        "contribution": -0.3
+      }
+    ],
+    "explanation": "Packing (Line PK-03) has a 0% chance of disruption, about Rs 129 at risk. Biggest driver: pm.",
+    "actions": [
+      {
+        "id": "machine_inspect",
+        "label": "Inspect the machine",
+        "owner": "Maintenance",
+        "cost": 18000
+      },
+      {
+        "id": "machine_slow",
+        "label": "Slow the machine",
+        "owner": "Supervisor",
+        "cost": 9000
+      },
+      {
+        "id": "material_expedite",
+        "label": "Expedite material",
+        "owner": "Stores",
+        "cost": 22000
+      }
+    ]
+  }
+]
