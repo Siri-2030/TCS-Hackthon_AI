@@ -1,0 +1,22 @@
+{
+  "rows": 3000,
+  "target_counts": {
+    "0": 2503,
+    "1": 497
+  },
+  "tables": {
+    "floor_notes": 1281,
+    "historical_shift_records": 3000,
+    "production_lines": 6
+  },
+  "feature_columns": [
+    "vib",
+    "pm",
+    "cover",
+    "delay",
+    "defect",
+    "att",
+    "change",
+    "notes"
+  ]
+}

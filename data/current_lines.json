@@ -1,12 +1,12 @@
 [
   {
     "id": "L1",
-    "name": "Raw Material Preparation",
+    "name": "Raw material preparation",
     "asset": "Hydraulic Cutting Machine",
     "units": 515,
     "margin": 620.0,
     "penalty": 320000.0,
-    "order": "Steel Blanks, ships 19 Jun",
+    "order": "Steel Blanks, ships 17 Jun",
     "values": {
       "vib": 3.3,
       "pm": 0,
@@ -21,12 +21,12 @@
   },
   {
     "id": "L2",
-    "name": "CNC Machining",
+    "name": "CNC machining",
     "asset": "Spindle CNC-07",
     "units": 626,
     "margin": 900.0,
     "penalty": 450000.0,
-    "order": "Brake Housings, ships 20 Jun",
+    "order": "Brake Housings, ships 18 Jun",
     "values": {
       "vib": 4.6,
       "pm": 18,
@@ -38,9 +38,9 @@
       "notes": 3
     },
     "note_log": [
-      "23:30 Increase in rejected components on Spindle CNC-07.",
-      "22:50 Increase in rejected components on Spindle CNC-07.",
-      "22:10 Increase in rejected components on Spindle CNC-07."
+      "07:30 Machine vibration observed on Spindle CNC-07.",
+      "06:50 Machine vibration observed on Spindle CNC-07.",
+      "06:10 Machine vibration observed on Spindle CNC-07."
     ]
   },
   {
@@ -50,7 +50,7 @@
     "units": 499,
     "margin": 700.0,
     "penalty": 280000.0,
-    "order": "Steering Knuckles, ships 21 Jun",
+    "order": "Steering Knuckles, ships 19 Jun",
     "values": {
       "vib": 3.03,
       "pm": 1,
@@ -65,12 +65,12 @@
   },
   {
     "id": "L4",
-    "name": "Surface Finishing",
+    "name": "Surface finishing",
     "asset": "Surface Treatment Equipment",
     "units": 411,
     "margin": 650.0,
     "penalty": 250000.0,
-    "order": "Control Arms, ships 19 Jun",
+    "order": "Control Arms, ships 17 Jun",
     "values": {
       "vib": 2.83,
       "pm": 2,
@@ -85,12 +85,12 @@
   },
   {
     "id": "L5",
-    "name": "Quality Inspection",
+    "name": "Quality inspection",
     "asset": "Automated Inspection System",
     "units": 679,
     "margin": 500.0,
     "penalty": 180000.0,
-    "order": "Gear Housings, ships 20 Jun",
+    "order": "Gear Housings, ships 18 Jun",
     "values": {
       "vib": 2.76,
       "pm": 2,
@@ -110,7 +110,7 @@
     "units": 776,
     "margin": 420.0,
     "penalty": 150000.0,
-    "order": "Component Kits, ships 21 Jun",
+    "order": "Component Kits, ships 19 Jun",
     "values": {
       "vib": 3.08,
       "pm": 0,

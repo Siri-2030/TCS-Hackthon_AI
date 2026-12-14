@@ -1,0 +1,4 @@
+note_id,line_id,asset,timestamp,note_text,issue_category,is_issue,record_id,synthetic
+CURRENT-L2-N1,L2,Spindle CNC-07,2025-06-16T07:30:00+05:30,07:30 Machine vibration observed on Spindle CNC-07.,machine_failure,True,,True
+CURRENT-L2-N2,L2,Spindle CNC-07,2025-06-16T06:50:00+05:30,06:50 Machine vibration observed on Spindle CNC-07.,machine_failure,True,,True
+CURRENT-L2-N3,L2,Spindle CNC-07,2025-06-16T06:10:00+05:30,06:10 Machine vibration observed on Spindle CNC-07.,machine_failure,True,,True

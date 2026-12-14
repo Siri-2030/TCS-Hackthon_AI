@@ -1,6 +1,6 @@
-# Contract notes
+# Contract assumptions
 
-These task-specific signal definitions and generation constraints complement the shared repository `CONTRACT.md`.
+The supplied workspace did not include `CONTRACT.md`. The attached ShiftWatch build plan and data prompt define the current implementation.
 
 - `vib`: mm/s, 1.5–9, higher risk is worse.
 - `pm`: overdue days, 0–30, higher is worse.

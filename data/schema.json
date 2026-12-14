@@ -1,0 +1,81 @@
+{
+  "input_features": [
+    "vib",
+    "pm",
+    "cover",
+    "delay",
+    "defect",
+    "att",
+    "change",
+    "notes"
+  ],
+  "target": "disrupted",
+  "target_horizon_hours": 8,
+  "feature_definitions": {
+    "vib": {
+      "description": "RMS machine vibration",
+      "unit": "mm/s",
+      "range": [
+        0.0,
+        20.0
+      ]
+    },
+    "pm": {
+      "description": "Preventive maintenance overdue indicator",
+      "unit": "binary 0/1",
+      "range": [
+        0,
+        1
+      ]
+    },
+    "cover": {
+      "description": "Usable material coverage at shift start",
+      "unit": "hours",
+      "range": [
+        0.0,
+        168.0
+      ]
+    },
+    "delay": {
+      "description": "Supplier delay at shift start",
+      "unit": "hours",
+      "range": [
+        0.0,
+        168.0
+      ]
+    },
+    "defect": {
+      "description": "Defective units divided by produced units in prior shift",
+      "unit": "ratio 0-1",
+      "range": [
+        0.0,
+        1.0
+      ]
+    },
+    "att": {
+      "description": "Available workers divided by required workers",
+      "unit": "ratio 0-1",
+      "range": [
+        0.0,
+        1.0
+      ]
+    },
+    "change": {
+      "description": "Absolute demand or priority change from the prior shift",
+      "unit": "ratio 0-1",
+      "range": [
+        0.0,
+        1.0
+      ]
+    },
+    "notes": {
+      "description": "Relevant issue-note count in the preceding 24 hours",
+      "unit": "count",
+      "range": [
+        0,
+        12
+      ]
+    }
+  },
+  "synthetic": true
+}
