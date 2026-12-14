@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Line Risk Desk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <h1>Line Risk Desk <span id="mockBadge" class="badge" hidden>sample data</span></h1>
+  <nav id="roles" class="seg" aria-label="Role">
+    <button data-role="manager" class="on">Plant manager</button>
+    <button data-role="supervisor">Supervisor</button>
+    <button data-role="maintenance">Maintenance</button>
+  </nav>
+  <nav id="views" class="seg" aria-label="View">
+    <button data-view="queue" class="on">Priority queue</button>
+    <button data-view="log">Escalations</button>
+  </nav>
+</header>
+<section id="metrics" class="metrics" aria-live="polite"></section>
+<main class="layout">
+  <section id="main"></section>
+  <aside id="detail" class="detail" hidden></aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

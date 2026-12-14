@@ -1,0 +1,22 @@
+{
+ "p": 0.41,
+ "rupees_at_risk": 184500,
+ "drivers": [
+  {
+   "key": "vib",
+   "value": 3.2,
+   "contribution": 0.9
+  }
+ ],
+ "values": {
+  "vib": 3.2,
+  "pm": 0,
+  "cover": 26,
+  "delay": 2,
+  "defect": 3.1,
+  "att": 91,
+  "change": 8,
+  "notes": 0
+ },
+ "level": "watch"
+}

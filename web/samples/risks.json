@@ -1,0 +1,382 @@
+[
+ {
+  "id": "L1",
+  "line_id": "L1",
+  "name": "Casting",
+  "asset": "Furnace F-02",
+  "units": 410,
+  "margin": 700,
+  "penalty": 300000,
+  "order": "Engine blocks, ships 20 Dec",
+  "values": {
+   "vib": 6.1,
+   "pm": 4,
+   "cover": 40,
+   "delay": 1,
+   "defect": 2.4,
+   "att": 94,
+   "change": 3,
+   "notes": 1
+  },
+  "note_log": [
+   "05:55 Furnace temp swing noted."
+  ],
+  "p": 0.34,
+  "rupees_at_risk": 102000,
+  "drivers": [
+   {
+    "key": "delay",
+    "value": 1,
+    "contribution": 0.6
+   },
+   {
+    "key": "defect",
+    "value": 2.4,
+    "contribution": 0.4
+   },
+   {
+    "key": "vib",
+    "value": 6.1,
+    "contribution": 0.3
+   }
+  ],
+  "explanation": "Casting is stable but furnace temperature swings are adding scrap risk.",
+  "actions": [
+   {
+    "id": "material_resequence",
+    "label": "Resequence material",
+    "owner": "Supervisor",
+    "cost": 8000
+   },
+   {
+    "id": "quality_verify",
+    "label": "Verify quality at station",
+    "owner": "Quality",
+    "cost": 12000
+   },
+   {
+    "id": "machine_inspect",
+    "label": "Inspect machine and do PM",
+    "owner": "Maintenance",
+    "cost": 18000
+   }
+  ],
+  "level": "watch"
+ },
+ {
+  "id": "L2",
+  "line_id": "L2",
+  "name": "CNC machining",
+  "asset": "Spindle CNC-07",
+  "units": 620,
+  "margin": 900,
+  "penalty": 450000,
+  "order": "Brake housings, ships 15 Dec",
+  "values": {
+   "vib": 7.4,
+   "pm": 18,
+   "cover": 26,
+   "delay": 2,
+   "defect": 3.1,
+   "att": 91,
+   "change": 8,
+   "notes": 3
+  },
+  "note_log": [
+   "06:40 Spindle noise on CNC-07."
+  ],
+  "p": 0.89,
+  "rupees_at_risk": 400500,
+  "drivers": [
+   {
+    "key": "vib",
+    "value": 7.4,
+    "contribution": 2.1
+   },
+   {
+    "key": "pm",
+    "value": 18,
+    "contribution": 1.2
+   },
+   {
+    "key": "cover",
+    "value": 26,
+    "contribution": 0.7
+   }
+  ],
+  "explanation": "Spindle vibration is far above normal and maintenance is overdue; the 15 Dec brake housing order is likely to slip.",
+  "actions": [
+   {
+    "id": "machine_inspect",
+    "label": "Inspect machine and do PM",
+    "owner": "Maintenance",
+    "cost": 18000
+   },
+   {
+    "id": "machine_slow",
+    "label": "Slow the machine",
+    "owner": "Supervisor",
+    "cost": 9000
+   },
+   {
+    "id": "material_expedite",
+    "label": "Expedite material",
+    "owner": "Stores",
+    "cost": 22000
+   }
+  ],
+  "level": "critical"
+ },
+ {
+  "id": "L3",
+  "line_id": "L3",
+  "name": "Welding",
+  "asset": "Robot W-03",
+  "units": 300,
+  "margin": 1100,
+  "penalty": 380000,
+  "order": "Chassis frames, ships 18 Dec",
+  "values": {
+   "vib": 5.2,
+   "pm": 12,
+   "cover": 22,
+   "delay": 3,
+   "defect": 4.0,
+   "att": 88,
+   "change": 5,
+   "notes": 2
+  },
+  "note_log": [
+   "06:10 Seam defects rising on W-03."
+  ],
+  "p": 0.62,
+  "rupees_at_risk": 235600,
+  "drivers": [
+   {
+    "key": "defect",
+    "value": 4.0,
+    "contribution": 1.4
+   },
+   {
+    "key": "att",
+    "value": 88,
+    "contribution": 0.8
+   },
+   {
+    "key": "delay",
+    "value": 3,
+    "contribution": 0.5
+   }
+  ],
+  "explanation": "Defect rate and absenteeism are both up; frames may miss the 18 Dec ship date.",
+  "actions": [
+   {
+    "id": "quality_verify",
+    "label": "Verify quality at station",
+    "owner": "Quality",
+    "cost": 12000
+   },
+   {
+    "id": "workforce_reassign",
+    "label": "Reassign skilled operators",
+    "owner": "Supervisor",
+    "cost": 14000
+   },
+   {
+    "id": "material_resequence",
+    "label": "Resequence material",
+    "owner": "Supervisor",
+    "cost": 8000
+   }
+  ],
+  "level": "critical"
+ },
+ {
+  "id": "L4",
+  "line_id": "L4",
+  "name": "Paint shop",
+  "asset": "Booth P-01",
+  "units": 520,
+  "margin": 400,
+  "penalty": 200000,
+  "order": "Door panels, ships 22 Dec",
+  "values": {
+   "vib": 3.0,
+   "pm": 0,
+   "cover": 44,
+   "delay": 0,
+   "defect": 1.2,
+   "att": 96,
+   "change": 1,
+   "notes": 0
+  },
+  "note_log": [],
+  "p": 0.21,
+  "rupees_at_risk": 42000,
+  "drivers": [
+   {
+    "key": "change",
+    "value": 1,
+    "contribution": 0.2
+   },
+   {
+    "key": "cover",
+    "value": 44,
+    "contribution": -0.4
+   },
+   {
+    "key": "vib",
+    "value": 3.0,
+    "contribution": 0.1
+   }
+  ],
+  "explanation": "Paint shop is healthy with comfortable stock cover.",
+  "actions": [
+   {
+    "id": "demand_freeze",
+    "label": "Freeze schedule changes",
+    "owner": "Plant manager",
+    "cost": 6000
+   },
+   {
+    "id": "material_expedite",
+    "label": "Expedite material",
+    "owner": "Stores",
+    "cost": 22000
+   },
+   {
+    "id": "machine_inspect",
+    "label": "Inspect machine and do PM",
+    "owner": "Maintenance",
+    "cost": 18000
+   }
+  ],
+  "level": "ok"
+ },
+ {
+  "id": "L5",
+  "line_id": "L5",
+  "name": "Assembly",
+  "asset": "Station A-05",
+  "units": 280,
+  "margin": 1500,
+  "penalty": 520000,
+  "order": "Gearboxes, ships 17 Dec",
+  "values": {
+   "vib": 4.4,
+   "pm": 6,
+   "cover": 30,
+   "delay": 2,
+   "defect": 2.8,
+   "att": 89,
+   "change": 9,
+   "notes": 2
+  },
+  "note_log": [
+   "07:00 Two operators on leave."
+  ],
+  "p": 0.48,
+  "rupees_at_risk": 249600,
+  "drivers": [
+   {
+    "key": "change",
+    "value": 9,
+    "contribution": 1.0
+   },
+   {
+    "key": "att",
+    "value": 89,
+    "contribution": 0.7
+   },
+   {
+    "key": "cover",
+    "value": 30,
+    "contribution": 0.3
+   }
+  ],
+  "explanation": "Frequent changeovers and low attendance are straining the line.",
+  "actions": [
+   {
+    "id": "demand_freeze",
+    "label": "Freeze schedule changes",
+    "owner": "Plant manager",
+    "cost": 6000
+   },
+   {
+    "id": "workforce_reassign",
+    "label": "Reassign skilled operators",
+    "owner": "Supervisor",
+    "cost": 14000
+   },
+   {
+    "id": "material_expedite",
+    "label": "Expedite material",
+    "owner": "Stores",
+    "cost": 22000
+   }
+  ],
+  "level": "watch"
+ },
+ {
+  "id": "L6",
+  "line_id": "L6",
+  "name": "Packing",
+  "asset": "Packer K-02",
+  "units": 900,
+  "margin": 150,
+  "penalty": 150000,
+  "order": "Spares kits, ships 28 Dec",
+  "values": {
+   "vib": 2.1,
+   "pm": 0,
+   "cover": 46,
+   "delay": 0,
+   "defect": 0.8,
+   "att": 97,
+   "change": 0,
+   "notes": 0
+  },
+  "note_log": [],
+  "p": 0.12,
+  "rupees_at_risk": 18000,
+  "drivers": [
+   {
+    "key": "cover",
+    "value": 46,
+    "contribution": -0.6
+   },
+   {
+    "key": "att",
+    "value": 97,
+    "contribution": -0.3
+   },
+   {
+    "key": "vib",
+    "value": 2.1,
+    "contribution": 0.1
+   }
+  ],
+  "explanation": "Packing is well ahead of schedule.",
+  "actions": [
+   {
+    "id": "material_expedite",
+    "label": "Expedite material",
+    "owner": "Stores",
+    "cost": 22000
+   },
+   {
+    "id": "workforce_reassign",
+    "label": "Reassign skilled operators",
+    "owner": "Supervisor",
+    "cost": 14000
+   },
+   {
+    "id": "machine_inspect",
+    "label": "Inspect machine and do PM",
+    "owner": "Maintenance",
+    "cost": 18000
+   }
+  ],
+  "level": "ok"
+ }
+]
