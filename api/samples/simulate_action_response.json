@@ -1,0 +1,37 @@
+{
+  "p": 0.2809,
+  "rupees_at_risk": 283147,
+  "drivers": [
+    {
+      "key": "defect",
+      "value": 3.1,
+      "contribution": 0.57
+    },
+    {
+      "key": "cover",
+      "value": 26,
+      "contribution": 0.4
+    },
+    {
+      "key": "att",
+      "value": 91,
+      "contribution": 0.25
+    },
+    {
+      "key": "delay",
+      "value": 2,
+      "contribution": 0.2
+    }
+  ],
+  "values": {
+    "vib": 3.2,
+    "pm": 0,
+    "cover": 26,
+    "delay": 2,
+    "defect": 3.1,
+    "att": 91,
+    "change": 8,
+    "notes": 0
+  },
+  "level": "ok"
+}

@@ -1,0 +1,321 @@
+[
+  {
+    "id": "L2",
+    "name": "CNC machining",
+    "asset": "Spindle CNC-07",
+    "units": 620,
+    "margin": 900,
+    "penalty": 450000,
+    "order": "Brake housings, ships 15 Dec",
+    "values": {
+      "vib": 7.4,
+      "pm": 18,
+      "cover": 26,
+      "delay": 2,
+      "defect": 3.1,
+      "att": 91,
+      "change": 8,
+      "notes": 3
+    },
+    "note_log": [
+      "06:40 Spindle noise on CNC-07."
+    ],
+    "p": 0.8984,
+    "rupees_at_risk": 905587,
+    "drivers": [
+      {
+        "key": "vib",
+        "value": 7.4,
+        "contribution": 1.61
+      },
+      {
+        "key": "pm",
+        "value": 18,
+        "contribution": 0.9
+      },
+      {
+        "key": "notes",
+        "value": 3,
+        "contribution": 0.75
+      },
+      {
+        "key": "defect",
+        "value": 3.1,
+        "contribution": 0.57
+      }
+    ],
+    "explanation": "CNC machining (Spindle CNC-07): failure probability 90%, about Rs 905,587 at risk. Main driver: vib. (stub text, supervisor view)",
+    "level": "critical",
+    "actions": [
+      {
+        "id": "machine_slow",
+        "label": "Slow the machine",
+        "owner": "Supervisor",
+        "cost": 9000
+      },
+      {
+        "id": "workforce_reassign",
+        "label": "Reassign skilled operators",
+        "owner": "Supervisor",
+        "cost": 14000
+      }
+    ]
+  },
+  {
+    "id": "L5",
+    "name": "Assembly",
+    "asset": "Conveyor A-01",
+    "units": 800,
+    "margin": 500,
+    "penalty": 300000,
+    "order": "Gearboxes, ships 17 Dec",
+    "values": {
+      "vib": 5.5,
+      "pm": 12,
+      "cover": 20,
+      "delay": 4,
+      "defect": 2.6,
+      "att": 82,
+      "change": 14,
+      "notes": 2
+    },
+    "note_log": [
+      "07:10 Two operators absent."
+    ],
+    "p": 0.8749,
+    "rupees_at_risk": 612430,
+    "drivers": [
+      {
+        "key": "vib",
+        "value": 5.5,
+        "contribution": 0.945
+      },
+      {
+        "key": "att",
+        "value": 82,
+        "contribution": 0.7
+      },
+      {
+        "key": "cover",
+        "value": 20,
+        "contribution": 0.64
+      },
+      {
+        "key": "pm",
+        "value": 12,
+        "contribution": 0.6
+      }
+    ],
+    "explanation": "Assembly (Conveyor A-01): failure probability 87%, about Rs 612,430 at risk. Main driver: vib. (stub text, supervisor view)",
+    "level": "critical",
+    "actions": [
+      {
+        "id": "workforce_reassign",
+        "label": "Reassign skilled operators",
+        "owner": "Supervisor",
+        "cost": 14000
+      },
+      {
+        "id": "machine_slow",
+        "label": "Slow the machine",
+        "owner": "Supervisor",
+        "cost": 9000
+      }
+    ]
+  },
+  {
+    "id": "L3",
+    "name": "Welding",
+    "asset": "Robot W-12",
+    "units": 300,
+    "margin": 1100,
+    "penalty": 200000,
+    "order": "Chassis frames, ships 18 Dec",
+    "values": {
+      "vib": 4.2,
+      "pm": 7,
+      "cover": 30,
+      "delay": 1,
+      "defect": 2.2,
+      "att": 92,
+      "change": 9,
+      "notes": 1
+    },
+    "note_log": [],
+    "p": 0.3705,
+    "rupees_at_risk": 196365,
+    "drivers": [
+      {
+        "key": "vib",
+        "value": 4.2,
+        "contribution": 0.49
+      },
+      {
+        "key": "pm",
+        "value": 7,
+        "contribution": 0.35
+      },
+      {
+        "key": "defect",
+        "value": 2.2,
+        "contribution": 0.3
+      },
+      {
+        "key": "notes",
+        "value": 1,
+        "contribution": 0.25
+      }
+    ],
+    "explanation": "Welding (Robot W-12): failure probability 37%, about Rs 196,365 at risk. Main driver: vib. (stub text, supervisor view)",
+    "level": "watch",
+    "actions": [
+      {
+        "id": "workforce_reassign",
+        "label": "Reassign skilled operators",
+        "owner": "Supervisor",
+        "cost": 14000
+      }
+    ]
+  },
+  {
+    "id": "L1",
+    "name": "Press shop",
+    "asset": "Press P-03",
+    "units": 400,
+    "margin": 700,
+    "penalty": 120000,
+    "order": "Door panels, ships 16 Dec",
+    "values": {
+      "vib": 3.1,
+      "pm": 2,
+      "cover": 40,
+      "delay": 0,
+      "defect": 1.3,
+      "att": 95,
+      "change": 4,
+      "notes": 0
+    },
+    "note_log": [],
+    "p": 0.0734,
+    "rupees_at_risk": 29360,
+    "drivers": [
+      {
+        "key": "cover",
+        "value": 40,
+        "contribution": -0.16
+      },
+      {
+        "key": "vib",
+        "value": 3.1,
+        "contribution": 0.105
+      },
+      {
+        "key": "pm",
+        "value": 2,
+        "contribution": 0.1
+      },
+      {
+        "key": "att",
+        "value": 95,
+        "contribution": 0.05
+      }
+    ],
+    "explanation": "Press shop (Press P-03): failure probability 7%, about Rs 29,360 at risk. Main driver: cover. (stub text, supervisor view)",
+    "level": "ok",
+    "actions": []
+  },
+  {
+    "id": "L6",
+    "name": "Packing",
+    "asset": "Packer K-05",
+    "units": 900,
+    "margin": 300,
+    "penalty": 50000,
+    "order": "Spares, ships 22 Dec",
+    "values": {
+      "vib": 2.2,
+      "pm": 1,
+      "cover": 38,
+      "delay": 0,
+      "defect": 0.9,
+      "att": 96,
+      "change": 3,
+      "notes": 0
+    },
+    "note_log": [],
+    "p": 0.0461,
+    "rupees_at_risk": 14752,
+    "drivers": [
+      {
+        "key": "vib",
+        "value": 2.2,
+        "contribution": -0.21
+      },
+      {
+        "key": "defect",
+        "value": 0.9,
+        "contribution": -0.09
+      },
+      {
+        "key": "cover",
+        "value": 38,
+        "contribution": -0.08
+      },
+      {
+        "key": "pm",
+        "value": 1,
+        "contribution": 0.05
+      }
+    ],
+    "explanation": "Packing (Packer K-05): failure probability 5%, about Rs 14,752 at risk. Main driver: vib. (stub text, supervisor view)",
+    "level": "ok",
+    "actions": []
+  },
+  {
+    "id": "L4",
+    "name": "Paint",
+    "asset": "Oven PO-02",
+    "units": 500,
+    "margin": 600,
+    "penalty": 80000,
+    "order": "Panels, ships 20 Dec",
+    "values": {
+      "vib": 2.6,
+      "pm": 0,
+      "cover": 44,
+      "delay": 0,
+      "defect": 1.0,
+      "att": 97,
+      "change": 2,
+      "notes": 0
+    },
+    "note_log": [],
+    "p": 0.0377,
+    "rupees_at_risk": 14326,
+    "drivers": [
+      {
+        "key": "cover",
+        "value": 44,
+        "contribution": -0.32
+      },
+      {
+        "key": "vib",
+        "value": 2.6,
+        "contribution": -0.07
+      },
+      {
+        "key": "defect",
+        "value": 1.0,
+        "contribution": -0.06
+      },
+      {
+        "key": "att",
+        "value": 97,
+        "contribution": -0.05
+      }
+    ],
+    "explanation": "Paint (Oven PO-02): failure probability 4%, about Rs 14,326 at risk. Main driver: cover. (stub text, supervisor view)",
+    "level": "ok",
+    "actions": []
+  }
+]

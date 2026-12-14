@@ -1,0 +1,74 @@
+{
+  "id": "L2",
+  "name": "CNC machining",
+  "asset": "Spindle CNC-07",
+  "units": 620,
+  "margin": 900,
+  "penalty": 450000,
+  "order": "Brake housings, ships 15 Dec",
+  "values": {
+    "vib": 7.4,
+    "pm": 18,
+    "cover": 26,
+    "delay": 2,
+    "defect": 3.1,
+    "att": 91,
+    "change": 8,
+    "notes": 3
+  },
+  "note_log": [
+    "06:40 Spindle noise on CNC-07."
+  ],
+  "p": 0.8984,
+  "rupees_at_risk": 905587,
+  "drivers": [
+    {
+      "key": "vib",
+      "value": 7.4,
+      "contribution": 1.61
+    },
+    {
+      "key": "pm",
+      "value": 18,
+      "contribution": 0.9
+    },
+    {
+      "key": "notes",
+      "value": 3,
+      "contribution": 0.75
+    },
+    {
+      "key": "defect",
+      "value": 3.1,
+      "contribution": 0.57
+    }
+  ],
+  "explanation": "CNC machining (Spindle CNC-07): failure probability 90%, about Rs 905,587 at risk. Main driver: vib. (stub text, manager view)",
+  "level": "critical",
+  "actions": [
+    {
+      "id": "machine_inspect",
+      "label": "Inspect and service the machine",
+      "owner": "Maintenance",
+      "cost": 18000
+    },
+    {
+      "id": "quality_verify",
+      "label": "Add quality verification",
+      "owner": "Quality",
+      "cost": 12000
+    },
+    {
+      "id": "machine_slow",
+      "label": "Slow the machine",
+      "owner": "Supervisor",
+      "cost": 9000
+    },
+    {
+      "id": "workforce_reassign",
+      "label": "Reassign skilled operators",
+      "owner": "Supervisor",
+      "cost": 14000
+    }
+  ]
+}
