@@ -1,0 +1,9 @@
+{
+ "lines": 6,
+ "high_risk": 2,
+ "rupees_at_risk": 1047700,
+ "model_recall": 0.86,
+ "model_precision": 0.74,
+ "limit_recall": 0.41,
+ "limit_precision": 0.58
+}

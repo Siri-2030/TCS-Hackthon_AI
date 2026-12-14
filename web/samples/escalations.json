@@ -1,0 +1,10 @@
+[
+ {
+  "id": 1,
+  "line_id": "L2",
+  "action_id": "machine_inspect",
+  "owner": "Maintenance",
+  "status": "open",
+  "created_at": "2026-12-14T13:15:00+05:30"
+ }
+]
