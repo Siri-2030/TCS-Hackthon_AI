@@ -64,6 +64,8 @@ def list_risks(role):
     pairs = [risk_item(ln, role) for ln in get_lines()]
     if role == "manager":
         pairs.sort(key=lambda x: -x[0]["rupees_at_risk"])
+    elif role == "supervisor":  # most likely to fail first
+        pairs.sort(key=lambda x: -x[0]["p"])
     else:  # lines where this role can remove the most risk first, then by rupees at risk
         pairs.sort(key=lambda x: (-x[1], -x[0]["rupees_at_risk"]))
     return [p[0] for p in pairs]

@@ -38,7 +38,7 @@ def _load_level():
 
 
 def _load_explain():
-    from ai import explain  # Member 5
+    from ai.explain import explain  # Member 5
     return explain
 
 

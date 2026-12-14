@@ -36,7 +36,7 @@ PROMPT = (
 
 def _driver(d):
     name, unit, healthy = LABELS.get(d["key"], (d["key"], "", None))
-    fact = {"name": name, "value": f"{d['value']}{unit}"}
+    fact = {"name": name, "value": f"{d['value']:g}{unit}"}
     if healthy is not None:
         fact["healthy"] = f"{healthy}{unit}"
     return fact
