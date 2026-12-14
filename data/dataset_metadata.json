@@ -1,0 +1,73 @@
+{
+  "dataset_version": "shiftwatch-data-v1",
+  "total_historical_records": 3000,
+  "total_production_lines": 6,
+  "feature_count": 8,
+  "input_features": [
+    "vib",
+    "pm",
+    "cover",
+    "delay",
+    "defect",
+    "att",
+    "change",
+    "notes"
+  ],
+  "target": "disrupted",
+  "disruption_count": 747,
+  "non_disruption_count": 2253,
+  "disruption_percentage": 24.9,
+  "missing_value_count": 0,
+  "duplicate_record_count": 0,
+  "feature_minimums": {
+    "vib": 1.5,
+    "pm": 0.0,
+    "cover": 3.75,
+    "delay": 0.0,
+    "defect": 0.5,
+    "att": 74.11,
+    "change": 0.0,
+    "notes": 0.0
+  },
+  "feature_maximums": {
+    "vib": 7.116,
+    "pm": 30.0,
+    "cover": 48.0,
+    "delay": 15.23,
+    "defect": 5.25,
+    "att": 100.0,
+    "change": 27.93,
+    "notes": 6.0
+  },
+  "feature_averages": {
+    "vib": 3.333376666666667,
+    "pm": 9.263983333333334,
+    "cover": 32.663513333333334,
+    "delay": 2.6708766666666666,
+    "defect": 1.79327,
+    "att": 94.61242666666668,
+    "change": 4.561,
+    "notes": 1.567
+  },
+  "scenario_distribution": {
+    "normal": 1332,
+    "machine_risk": 302,
+    "maintenance_risk": 255,
+    "material_shortage": 252,
+    "supplier_delay": 215,
+    "quality_deviation": 197,
+    "workforce_shortage": 178,
+    "schedule_change": 151,
+    "multiple_risks": 118
+  },
+  "historical_time_range": {
+    "start": "2025-01-01T00:00:00+05:30",
+    "end": "2025-06-16T08:00:00+05:30"
+  },
+  "timezone": "Asia/Kolkata",
+  "random_seed": 42,
+  "prediction_horizon_hours": 8,
+  "data_source": "synthetic_shiftwatch",
+  "synthetic": true,
+  "assumptions": "Operational signals are correlated with noisy line conditions; disrupted labels are sampled probabilistically with noise. All records are synthetic."
+}

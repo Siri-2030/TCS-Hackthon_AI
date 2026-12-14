@@ -1,0 +1,126 @@
+[
+  {
+    "id": "L1",
+    "name": "Raw Material Preparation",
+    "asset": "Hydraulic Cutting Machine",
+    "units": 515,
+    "margin": 620.0,
+    "penalty": 320000.0,
+    "order": "Steel Blanks, ships 19 Jun",
+    "values": {
+      "vib": 3.3,
+      "pm": 0,
+      "cover": 33.89,
+      "delay": 2.2,
+      "defect": 1.07,
+      "att": 96.88,
+      "change": 3.79,
+      "notes": 0
+    },
+    "note_log": []
+  },
+  {
+    "id": "L2",
+    "name": "CNC Machining",
+    "asset": "Spindle CNC-07",
+    "units": 626,
+    "margin": 900.0,
+    "penalty": 450000.0,
+    "order": "Brake Housings, ships 20 Jun",
+    "values": {
+      "vib": 4.6,
+      "pm": 18,
+      "cover": 41.67,
+      "delay": 0.81,
+      "defect": 1.11,
+      "att": 94.65,
+      "change": 3.41,
+      "notes": 3
+    },
+    "note_log": [
+      "23:30 Increase in rejected components on Spindle CNC-07.",
+      "22:50 Increase in rejected components on Spindle CNC-07.",
+      "22:10 Increase in rejected components on Spindle CNC-07."
+    ]
+  },
+  {
+    "id": "L3",
+    "name": "Assembly",
+    "asset": "Automated Assembly Station",
+    "units": 499,
+    "margin": 700.0,
+    "penalty": 280000.0,
+    "order": "Steering Knuckles, ships 21 Jun",
+    "values": {
+      "vib": 3.03,
+      "pm": 1,
+      "cover": 35.45,
+      "delay": 0.0,
+      "defect": 0.94,
+      "att": 82.0,
+      "change": 2.25,
+      "notes": 0
+    },
+    "note_log": []
+  },
+  {
+    "id": "L4",
+    "name": "Surface Finishing",
+    "asset": "Surface Treatment Equipment",
+    "units": 411,
+    "margin": 650.0,
+    "penalty": 250000.0,
+    "order": "Control Arms, ships 19 Jun",
+    "values": {
+      "vib": 2.83,
+      "pm": 2,
+      "cover": 10.0,
+      "delay": 8.0,
+      "defect": 1.43,
+      "att": 96.34,
+      "change": 1.98,
+      "notes": 0
+    },
+    "note_log": []
+  },
+  {
+    "id": "L5",
+    "name": "Quality Inspection",
+    "asset": "Automated Inspection System",
+    "units": 679,
+    "margin": 500.0,
+    "penalty": 180000.0,
+    "order": "Gear Housings, ships 20 Jun",
+    "values": {
+      "vib": 2.76,
+      "pm": 2,
+      "cover": 34.13,
+      "delay": 1.92,
+      "defect": 4.2,
+      "att": 94.35,
+      "change": 2.72,
+      "notes": 0
+    },
+    "note_log": []
+  },
+  {
+    "id": "L6",
+    "name": "Packaging",
+    "asset": "Packaging Conveyor",
+    "units": 776,
+    "margin": 420.0,
+    "penalty": 150000.0,
+    "order": "Component Kits, ships 21 Jun",
+    "values": {
+      "vib": 3.08,
+      "pm": 0,
+      "cover": 37.96,
+      "delay": 0.52,
+      "defect": 0.98,
+      "att": 89.0,
+      "change": 16.0,
+      "notes": 0
+    },
+    "note_log": []
+  }
+]
